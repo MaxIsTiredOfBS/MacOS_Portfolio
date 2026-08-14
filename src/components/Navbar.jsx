@@ -6,7 +6,7 @@ const Navbar = () => {
   return (
     <nav>
       <div>
-        <img src="/images/logo.svg" alt="logo" />
+        <img src="/images/logo.svg" alt="Logo" />
         <p className="font-bold">Vishesh's Portfolio</p>
 
         <ul>
