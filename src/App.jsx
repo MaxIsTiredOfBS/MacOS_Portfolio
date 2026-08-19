@@ -1,4 +1,5 @@
 import Dock from "#components/Dock"
+import Home from "#components/Home"
 import Navbar from "#components/Navbar"
 import Welcome from "#components/Welcome"
 import { Finder, Image, Resume, Safari, Terminal, Text, Contact } from "./windows"
@@ -21,6 +22,7 @@ const App = () => {
       <Text />
       <Image />
       <Contact />
+      <Home />
     </main>
   )
 }
